@@ -1,0 +1,1 @@
+AstroGame is a community driven space game which looks like it's idol [OGame](https://lobby.ogame.gameforge.com/).

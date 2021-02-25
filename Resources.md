@@ -1,0 +1,1 @@
+Resources are the basic resources an stellar object offers and a player can have. They are used to craft more special materials
